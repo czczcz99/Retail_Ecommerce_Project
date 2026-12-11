@@ -1,0 +1,31 @@
+company,fiscal_year,strategy_category,strategy_description,revenue_millions_usd,online_sales_millions_usd,online_sales_scope,operating_margin,revenue_growth
+Best Buy,2015,Digital infrastructure,Served customers through websites and mobile applications alongside physical stores,40339.0,3533.0,US,3.59,-0.67
+Best Buy,2015,Fulfillment,Used ship-from-store capabilities to improve product availability and delivery times,40339.0,3533.0,US,3.59,-0.67
+Best Buy,2018,Fulfillment,Enabled shipping from all US Best Buy stores and large-format Canadian stores,42151.0,5993.0,US,4.37,6.97
+Best Buy,2018,Omnichannel retail,Allowed customers to collect online orders at physical stores,42151.0,5993.0,US,4.37,6.97
+Best Buy,2021,Fulfillment,Implemented contactless curbside-only operations during the pandemic,47262.0,18674.0,US,5.06,8.3
+Best Buy,2021,Fulfillment,Provided alternative pickup locations and direct home delivery for online purchases,47262.0,18674.0,US,5.06,8.3
+Best Buy,2024,Fulfillment,Continued offering curbside pickup for many products at most domestic stores,43452.0,13102.0,US,3.62,-6.15
+Best Buy,2025,Digital infrastructure,Centrally managed online and mobile application operations across sales channels,41528.0,12994.0,US,3.04,-4.43
+Best Buy,2025,Fulfillment,Used ship-from-store capabilities to provide additional fast delivery options,41528.0,12994.0,US,3.04,-4.43
+Best Buy,2025,Omnichannel retail,Operated an integrated platform connecting online shopping with stores and in-home services,41528.0,12994.0,US,3.04,-4.43
+Target,2018,Acquisitions,Used wholly owned subsidiary Shipt to support delivery services,75356.0,5285.0,US,5.45,3.63
+Target,2018,Fulfillment,Expanded same-day and Drive Up fulfillment capabilities nationwide,75356.0,5285.0,US,5.45,3.63
+Target,2018,Omnichannel retail,Used physical stores as fulfillment locations to improve product availability and delivery times,75356.0,5285.0,US,5.45,3.63
+Target,2021,Fulfillment,Offered same-day fulfillment through Order Pickup and Drive Up and Shipt,106005.0,19771.0,US,8.44,13.3
+Target,2021,Omnichannel retail,Fulfilled the majority of digitally originated sales through physical stores,106005.0,19771.0,US,8.44,13.3
+Target,2021,Store optimization,Outlined store remodeling plans that included optimization for same-day fulfillment services,106005.0,19771.0,US,8.44,13.3
+Target,2024,Digital marketplace,Identified expansion of the Target Plus third-party marketplace as a strategic priority,106566.0,20545.0,US,5.22,-0.79
+Target,2024,Membership programs,Relaunched the Target Circle loyalty platform,106566.0,20545.0,US,5.22,-0.79
+Target,2025,Membership programs,Offered unlimited same-day delivery on eligible orders over $35 through paid Target Circle 360 memberships,104780.0,21160.0,US,4.88,-1.68
+Target,2025,Omnichannel retail,Continued using stores to fulfill most digitally originated sales and reduce shipping costs,104780.0,21160.0,US,4.88,-1.68
+Walmart,2012,Digital infrastructure,Sam's Club mobile application enabled members to browse inventory and manage shopping lists and memberships,446950.0,,,5.94,5.95
+Walmart,2015,Digital infrastructure,Invested in a global technology platform to improve e-commerce websites and mobile applications,485651.0,,,5.59,1.96
+Walmart,2015,Fulfillment,Relaunched Club Pickup to serve both Savings and Business members,485651.0,,,5.59,1.96
+Walmart,2015,Fulfillment,Tested Click and Collect pickup locations across key markets,485651.0,,,5.59,1.96
+Walmart,2015,Supply chain,Invested in additional fulfillment centers to improve merchandise delivery speed,485651.0,,,5.59,1.96
+Walmart,2018,Digital marketplace,Launched e-commerce marketplaces in Canada and Mexico to expand customer access to merchandise,500343.0,,,4.08,2.98
+Walmart,2018,Omnichannel retail,Pursued integration of physical stores and e-commerce operations to improve customer convenience,500343.0,,,4.08,2.98
+Walmart,2021,Fulfillment,Launched curbside pickup at all Sam's Club locations,559151.0,64900.0,Global,4.03,6.72
+Walmart,2021,Membership programs,Launched Walmart Plus membership program,559151.0,64900.0,Global,4.03,6.72
+Walmart,2025,Acquisitions,Maintained international digital capabilities through majority stakes in Flipkart and PhonePe,680985.0,120900.0,Global,4.31,5.07

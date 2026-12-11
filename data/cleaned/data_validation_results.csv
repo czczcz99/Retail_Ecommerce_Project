@@ -1,0 +1,54 @@
+validation_check,status
+64 quarterly observations,PASS
+No missing Census values,PASS
+No duplicate quarters,PASS
+Complete year coverage from 2010 to 2025,PASS
+Four quarters per year,PASS
+Positive retail and e-commerce sales,PASS
+E-commerce sales do not exceed total retail sales,PASS
+E-commerce shares between 0 and 100,PASS
+Reported e-commerce shares match calculated shares,PASS
+48 retailer financial observations,PASS
+Correct retailer names,PASS
+16 financial observations per retailer,PASS
+Complete fiscal-year coverage for each retailer,PASS
+No duplicate company and fiscal-year combinations,PASS
+No missing required financial values,PASS
+All retailer revenue values are positive,PASS
+32 available online sales observations,PASS
+Online sales values are nonnegative,PASS
+Online sales and geographic scope availability agree,PASS
+Five expected missing revenue growth observations,PASS
+Operating margin calculations are correct,PASS
+Net margin calculations are correct,PASS
+All fiscal-year ending dates are valid,PASS
+Calendar-year alignment is consistent,PASS
+46 combined financial and Census observations,PASS
+No duplicate company and calendar-year combinations,PASS
+Combined calendar years within analysis period,PASS
+No missing national sales values after join,PASS
+Expected combined observations per company,PASS
+30 strategy observations,PASS
+10 strategy observations per retailer,PASS
+No missing strategy values,PASS
+No duplicate strategy observations,PASS
+Eight unique strategy categories,PASS
+Strategy years within analysis period,PASS
+All strategy page numbers are positive,PASS
+All strategies match retailer financial records,PASS
+80 financial source records,PASS
+No missing financial source information,PASS
+No duplicate financial source records,PASS
+Expected source records per company,PASS
+All retailer financial years have source references,PASS
+All referenced financial reports exist,PASS
+All referenced strategy reports exist,PASS
+SQLite database integrity check,PASS
+census_ecommerce contains 64 records,PASS
+retailer_financials contains 48 records,PASS
+retailer_strategies contains 30 records,PASS
+Census primary key is correctly defined,PASS
+Retailer composite primary key is correctly defined,PASS
+Strategy primary key is correctly defined,PASS
+Strategy composite foreign key is correctly defined,PASS
+No database foreign key violations,PASS

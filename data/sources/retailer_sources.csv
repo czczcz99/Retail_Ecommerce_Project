@@ -1,0 +1,81 @@
+company,fiscal_year,report_filename,source_url,page_number,notes
+Walmart,2010,walmart_2012.pdf,https://stock.walmart.com/financial-information/annual-reports,34,PDF page - Consolidated statements of income
+Walmart,2011,walmart_2012.pdf,https://stock.walmart.com/financial-information/annual-reports,34,PDF page - Consolidated statements of income
+Walmart,2012,walmart_2012.pdf,https://stock.walmart.com/financial-information/annual-reports,34,PDF page - Consolidated statements of income
+Walmart,2013,walmart_2015.pdf,https://stock.walmart.com/financial-information/annual-reports,38,PDF page - Consolidated statements of income
+Walmart,2014,walmart_2015.pdf,https://stock.walmart.com/financial-information/annual-reports,38,PDF page - Consolidated statements of income
+Walmart,2015,walmart_2015.pdf,https://stock.walmart.com/financial-information/annual-reports,38,PDF page - Consolidated statements of income
+Walmart,2016,walmart_2018.pdf,https://stock.walmart.com/financial-information/annual-reports,61,PDF page - Consolidated statements of income
+Walmart,2017,walmart_2018.pdf,https://stock.walmart.com/financial-information/annual-reports,61,PDF page - Consolidated statements of income
+Walmart,2018,walmart_2018.pdf,https://stock.walmart.com/financial-information/annual-reports,61,PDF page - Consolidated statements of income
+Walmart,2019,walmart_2021_10k.pdf,https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-21-000033/wmt-20210131.htm,75,PDF page - Consolidated statements of income
+Walmart,2020,walmart_2021_10k.pdf,https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-21-000033/wmt-20210131.htm,75,PDF page - Consolidated statements of income
+Walmart,2021,walmart_2021_10k.pdf,https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-21-000033/wmt-20210131.htm,75,PDF page - Consolidated statements of income
+Walmart,2022,walmart_2024_10k.pdf,https://stock.walmart.com/sec-filings/annual-reports,54,PDF page - Consolidated statements of income
+Walmart,2023,walmart_2024_10k.pdf,https://stock.walmart.com/sec-filings/annual-reports,54,PDF page - Consolidated statements of income
+Walmart,2024,walmart_2024_10k.pdf,https://stock.walmart.com/sec-filings/annual-reports,54,PDF page - Consolidated statements of income
+Walmart,2025,walmart_2025.pdf,https://stock.walmart.com/financial-information/annual-reports,55,PDF page - Consolidated statements of income
+Walmart,2020,walmart_2021_10k.pdf,https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-21-000033/wmt-20210131.htm,113,PDF page - Global ecommerce sales calculated from three rounded segment figures
+Walmart,2021,walmart_2021_10k.pdf,https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-21-000033/wmt-20210131.htm,113,PDF page - Global ecommerce sales calculated from three rounded segment figures
+Walmart,2022,walmart_2024_10k.pdf,https://stock.walmart.com/sec-filings/annual-reports,80,PDF page - Global ecommerce sales calculated from three rounded segment figures
+Walmart,2023,walmart_2025.pdf,https://stock.walmart.com/financial-information/annual-reports,81-82,PDF page - Global ecommerce sales calculated from three rounded segment figures
+Walmart,2024,walmart_2025.pdf,https://stock.walmart.com/financial-information/annual-reports,81-82,PDF page - Global ecommerce sales calculated from three rounded segment figures
+Walmart,2025,walmart_2025.pdf,https://stock.walmart.com/financial-information/annual-reports,81-82,PDF page - Global ecommerce sales calculated from three rounded segment figures
+Target,2010,target_2012.pdf,https://corporate.target.com/getmedia/e6d323ef-9688-4ae1-8008-48040544078a/Annual-Report_2012.pdf,49,PDF page - Consolidated statements of operations
+Target,2011,target_2012.pdf,https://corporate.target.com/getmedia/e6d323ef-9688-4ae1-8008-48040544078a/Annual-Report_2012.pdf,49,PDF page - Consolidated statements of operations
+Target,2012,target_2012.pdf,https://corporate.target.com/getmedia/e6d323ef-9688-4ae1-8008-48040544078a/Annual-Report_2012.pdf,49,PDF page - Consolidated statements of operations
+Target,2013,target_2015.pdf,https://corporate.target.com/getmedia/e503afc7-58e1-468c-8ff2-8442b3a4a699/Target-2015-Annual-Report.pdf,39,PDF page - Consolidated statements of operations
+Target,2014,target_2015.pdf,https://corporate.target.com/getmedia/e503afc7-58e1-468c-8ff2-8442b3a4a699/Target-2015-Annual-Report.pdf,39,PDF page - Consolidated statements of operations
+Target,2015,target_2015.pdf,https://corporate.target.com/getmedia/e503afc7-58e1-468c-8ff2-8442b3a4a699/Target-2015-Annual-Report.pdf,39,PDF page - Consolidated statements of operations
+Target,2016,target_2018.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,42,PDF page - Consolidated statements of operations
+Target,2017,target_2018.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,42,PDF page - Consolidated statements of operations
+Target,2018,target_2018.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,42,PDF page - Consolidated statements of operations
+Target,2019,target_2021.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,45,PDF page - Consolidated statements of operations
+Target,2020,target_2021.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,45,PDF page - Consolidated statements of operations
+Target,2021,target_2021.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,45,PDF page - Consolidated statements of operations
+Target,2022,target_2024.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,49,PDF page - Consolidated statements of operations
+Target,2023,target_2024.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,49,PDF page - Consolidated statements of operations
+Target,2024,target_2024.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,49,PDF page - Consolidated statements of operations
+Target,2025,target_2025.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,51,PDF page - Consolidated statements of operations
+Target,2013,target_2015.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,23;39,PDF page - Estimated digital sales using 2.0 percent of 71279
+Target,2014,target_2015.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,23;39,PDF page - Estimated digital sales using 2.6 percent of 72618
+Target,2015,target_2015.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,23;39,PDF page - Estimated digital sales using 3.4 percent of 73785
+Target,2016,target_2018.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,26;42,PDF page - Estimated digital sales using 4.4 percent of 69414
+Target,2017,target_2018.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,26;42,PDF page - Estimated digital sales using 5.5 percent of 71786
+Target,2018,target_2018.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,26;42,PDF page - Estimated digital sales using 7.1 percent of 74433
+Target,2019,target_2021.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,28;45,PDF page - Estimated digital sales using 8.8 percent of 77130
+Target,2020,target_2021.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,28;45,PDF page - Estimated digital sales using 17.9 percent of 92400
+Target,2021,target_2021.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,28;45,PDF page - Estimated digital sales using 18.9 percent of 104611
+Target,2022,target_2024.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,34;55,PDF page - Estimated digital sales using 18.6 percent of 107588
+Target,2023,target_2024.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,34;55,PDF page - Estimated digital sales using 18.3 percent of 105803
+Target,2024,target_2024.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,34;55,PDF page - Estimated digital sales using 19.6 percent of 104820
+Target,2025,target_2025.pdf,https://corporate.target.com/investors/annual/annual-reports-and-archive,36;57,PDF page - Estimated digital sales using 20.6 percent of 102717
+Best Buy,2010,best_buy_2012.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,67,PDF page - Consolidated statements of earnings
+Best Buy,2011,best_buy_2012.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,67,PDF page - Consolidated statements of earnings
+Best Buy,2012,best_buy_2012.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,67,PDF page - Consolidated statements of earnings
+Best Buy,2013,best_buy_2015.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,59,PDF page - Consolidated statements of earnings for 11-month fiscal period
+Best Buy,2014,best_buy_2015.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,59,PDF page - Consolidated statements of earnings
+Best Buy,2015,best_buy_2015.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,59,PDF page - Consolidated statements of earnings
+Best Buy,2016,best_buy_2018.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,58,PDF page - Consolidated statements of earnings
+Best Buy,2017,best_buy_2018.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,58,PDF page - Consolidated statements of earnings
+Best Buy,2018,best_buy_2018.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,58,PDF page - Consolidated statements of earnings
+Best Buy,2019,best_buy_2021.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,44,PDF page - Consolidated statements of earnings
+Best Buy,2020,best_buy_2021.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,44,PDF page - Consolidated statements of earnings
+Best Buy,2021,best_buy_2021.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,44,PDF page - Consolidated statements of earnings
+Best Buy,2022,best_buy_2024.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,42,PDF page - Consolidated statements of earnings
+Best Buy,2023,best_buy_2024.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,42,PDF page - Consolidated statements of earnings
+Best Buy,2024,best_buy_2024.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,42,PDF page - Consolidated statements of earnings
+Best Buy,2025,best_buy_2025.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,41,PDF page - Consolidated statements of earnings
+Best Buy,2013,best_buy_2015.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,34,PDF page - Estimated online sales using 7.2 percent of 33222
+Best Buy,2014,best_buy_2015.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,34,PDF page - Estimated online sales using 8.5 percent of 35831
+Best Buy,2015,best_buy_2015.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,34,PDF page - Estimated online sales using 9.8 percent of 36055
+Best Buy,2016,best_buy_2018.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,34,PDF page - Estimated online sales using 11.0 percent of 36365
+Best Buy,2017,best_buy_2018.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,34,PDF page - Estimated online sales using 13.4 percent of 36248
+Best Buy,2018,best_buy_2018.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,34,PDF page - Estimated online sales using 15.5 percent of 38662
+Best Buy,2019,best_buy_2021.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,29,PDF page - Reported domestic online revenue
+Best Buy,2020,best_buy_2021.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,29,PDF page - Reported domestic online revenue
+Best Buy,2021,best_buy_2021.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,29,PDF page - Reported domestic online revenue
+Best Buy,2022,best_buy_2024.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,28,PDF page - Reported domestic online revenue
+Best Buy,2023,best_buy_2024.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,28,PDF page - Reported domestic online revenue
+Best Buy,2024,best_buy_2024.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,28,PDF page - Reported domestic online revenue
+Best Buy,2025,best_buy_2025.pdf,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,28,PDF page - Reported domestic online revenue

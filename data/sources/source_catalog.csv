@@ -1,0 +1,5 @@
+source_id,organization,dataset,source_url,raw_filename
+1,U.S. Census Bureau,Adjusted Retail E-Commerce Sales Time Series,https://www.census.gov/retail/eCommerce.html,census_ecommerce_adjusted.txt
+2,Walmart,Annual Reports,https://stock.walmart.com/financial-information/annual-reports,walmart_financials.csv
+3,Target,Annual Reports,https://corporate.target.com/investors/annual/annual-reports-and-archive,target_financials.csv
+4,Best Buy,Annual Reports,https://stocklight.com/stocks/us/nyse-bby/best-buy/annual-reports,best_buy_financials.csv
